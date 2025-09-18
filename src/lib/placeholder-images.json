@@ -1,3 +1,10 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "ingredient-list",
+      "description": "A placeholder image for an ingredient list on a product.",
+      "imageUrl": "https://picsum.photos/seed/ingredients/600/400",
+      "imageHint": "ingredient list"
+    }
+  ]
 }
